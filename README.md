@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **hide.me VPN** for Windows.
-
-<p align="center">
-  <a href="https://hideme.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-hide.me%20VPN-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download hide.me VPN">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Hide me VPN** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hideme.kolmods.com](https://hideme.kolmods.com/)** |
-| **Full URL** | `https://hideme.kolmods.com/` |
+| **Direct link** | **[Download](https://rnldcffbmvv.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — hideme.kolmods.com](https://hideme.kolmods.com/)** (link above)
+1. Open **[Link](https://rnldcffbmvv.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://hideme.kolmods.com/"><strong>⬇ Download hide.me VPN now</strong></a></p>
-
----
 
 ## About
 
